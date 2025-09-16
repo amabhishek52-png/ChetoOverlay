@@ -2,14 +2,6 @@ workflows:
   android-overlay:
     name: Build Cheto Overlay APK
     max_build_duration: 60
-    environment:
-      vars:
-        FLUTTER_CHANNEL: stable
-      android:
-        build_tools_version: 33.0.2
-        compile_sdk: 33
-        target_sdk: 33
-        min_sdk: 21
     scripts:
       - name: Build APK
         script: ./gradlew assembleDebug
